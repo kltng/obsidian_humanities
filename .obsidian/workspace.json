@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "12af3a0be68d3c7a",
+    "type": "split",
+    "children": [
+      {
+        "id": "c45a14e63aefd088",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de4ba0fdc5de17b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02-Research-Workflow/03-Source-Annotation.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03-Source-Annotation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ce22e2ae2422bd84",
+    "type": "split",
+    "children": [
+      {
+        "id": "c766a3d2c1f76025",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "090921e53f5d44bb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "35c877f884a0666f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3f1791b0ec4c51a1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fcff944941d843fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c575a97274d5461",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8ba99d4e397f6eab",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02-Research-Workflow/03-Source-Annotation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 03-Source-Annotation"
+            }
+          },
+          {
+            "id": "bf8bc5cf9a74ddc3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02-Research-Workflow/03-Source-Annotation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 03-Source-Annotation"
+            }
+          },
+          {
+            "id": "565800294b409ac2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5de3ba72acecca3d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "de4ba0fdc5de17b9",
+  "lastOpenFiles": [
+    "02-Research-Workflow/02-Bibliography-Management.md",
+    "02-Research-Workflow/01-Reading-Notes.md",
+    "01-Foundations/Exercises/Foundation-Exercises.md",
+    "03-Structured-Data/01-Frontmatter-Design.md",
+    "04-Analysis/04-OpenCode-as-Data-Processor.md",
+    "04-Analysis/03-Text-Analysis.md",
+    "04-Analysis/02-Pattern-Discovery.md",
+    "04-Analysis/01-Network-Visualization.md",
+    "05-Customization/05-Community-Plugins.md",
+    "05-Customization/04-Configuring-MCP-Servers.md",
+    "05-Customization/03-Slash-Commands-in-Action.md",
+    "05-Customization/02-What-Are-Skills.md",
+    "05-Customization/01-What-Are-MCP-Servers.md",
+    "Templates/Bibliography.md",
+    "Templates/Person.md",
+    "Templates/Reading-Note.md",
+    "Sample-Project/Events/Donglin-Persecution.md",
+    "Sample-Project/Canvas/Qian-Qianyi-Network.canvas",
+    "Sample-Project/Bibliography/Struve-Southern-Ming.md",
+    "Sample-Project/Bibliography/Ko-Teachers-of-Inner-Chambers.md",
+    "Sample-Project/Bibliography/Elman-Cultural-History-Civil-Examinations.md",
+    "Sample-Project/Bibliography/Chang-Late-Ming-Poet.md",
+    "Sample-Project/Bibliography/Brook-Confusions-of-Pleasure.md",
+    "00-Start-Here/How-to-Use-This-Vault.md",
+    "01-Foundations/01-Your-First-Note.md"
+  ]
+}
