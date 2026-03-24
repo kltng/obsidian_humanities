@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'file.inFolder("Sample-Project/Events")'
+    - 'file.hasTag("event")'
+
+views:
+  - type: table
+    name: "Events Timeline 大事年表"
+    order:
+      - date
+      - name
+      - name_zh
+      - location
+      - type
+    sort:
+      - property: date
+        direction: asc

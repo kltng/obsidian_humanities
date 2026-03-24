@@ -1,0 +1,18 @@
+filters:
+  and:
+    - 'file.inFolder("Sample-Project/People")'
+    - 'file.hasTag("person")'
+
+views:
+  - type: table
+    name: "People Database 人物資料庫"
+    order:
+      - name
+      - name_zh
+      - birth
+      - death
+      - native_place
+      - roles
+    sort:
+      - property: birth
+        direction: asc
