@@ -7,7 +7,7 @@
 
 MCP stands for **Model Context Protocol**. It is an open standard that lets AI agents connect to external tools and data sources.
 
-Think of it this way: by default, your AI assistant (OpenCode / Claude) knows a great deal about the world from its training, but it cannot reach outside itself. It cannot browse the web right now, look up a record in your Zotero library, or query a historical database. MCP servers close that gap.
+Think of it this way: by default, your AI assistant (Codex CLI) knows a great deal about the world from its training, but it cannot reach outside itself. It cannot browse the web right now, look up a record in your Zotero library, or query a historical database. MCP servers close that gap.
 
 > [!analogy] MCP servers are like plugins for your AI assistant — they give it new abilities.
 > Just as Obsidian gains new features when you install a community plugin, your AI agent gains new capabilities when an MCP server is connected to it.
@@ -38,7 +38,7 @@ These are not hypothetical. Scholars have already built MCP servers for Zotero a
 
 ## What Comes Next
 
-This tutorial is conceptual. The hands-on configuration steps — where to put the JSON, how to test that a server is working — are in [[04-Configuring-MCP-Servers]].
+This tutorial is conceptual. The hands-on configuration steps — where to put the TOML config, how to test that a server is working — are in [[04-Configuring-MCP-Servers]].
 
 > [!summary] Key Takeaway
 > MCP servers extend your AI agent by connecting it to external tools and data sources. For humanities work, the most valuable examples are web search, bibliography managers like Zotero, and discipline-specific databases like CBDB.

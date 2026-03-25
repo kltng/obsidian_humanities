@@ -1,0 +1,5 @@
+# Codex CLI local config (may contain API keys)
+.codex/
+
+# Claude Code config (not used in this edition)
+.claude/

@@ -11,7 +11,7 @@ You can think of a skill as a detailed job briefing: instead of explaining your 
 
 ## How Skills Work
 
-1. A SKILL.md file lives in a designated skills folder (typically `.claude/skills/` in your project).
+1. A SKILL.md file lives in a designated skills folder (typically `.agents/skills/` in your project, or `~/.agents/skills/` for user-level skills).
 2. Each file describes a task — its purpose, the steps the AI should follow, the output format expected, and any relevant conventions.
 3. When you type a slash command such as `/obsidian-markdown`, the skill router matches the command to the correct SKILL.md and loads it into context.
 4. The AI then acts as if it already knows the conventions, formats, and procedures for that task.

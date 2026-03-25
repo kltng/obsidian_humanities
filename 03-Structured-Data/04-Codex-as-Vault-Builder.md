@@ -1,17 +1,17 @@
 ---
-title: "04 — OpenCode as Vault Builder"
+title: "04 — Codex CLI as Vault Builder"
 layer: 3
 topic: structured-data
-tags: [tutorial, structured-data, opencode, automation]
+tags: [tutorial, structured-data, codex, automation]
 ---
 
-# OpenCode as Vault Builder
+# Codex CLI as Vault Builder
 
-Once you have designed consistent frontmatter schemas and understand how Bases work, you face a practical challenge: populating your vault with well-structured notes takes time. OpenCode — the AI-assisted coding environment embedded in this workflow — can act as a **vault builder**, generating batches of correctly formatted notes, creating Base files, and querying your vault contents using slash commands.
+Once you have designed consistent frontmatter schemas and understand how Bases work, you face a practical challenge: populating your vault with well-structured notes takes time. Codex CLI — the AI-assisted coding environment embedded in this workflow — can act as a **vault builder**, generating batches of correctly formatted notes, creating Base files, and querying your vault contents using slash commands.
 
 ## What Are Slash Commands?
 
-In OpenCode, slash commands are shorthand instructions that invoke specific behaviors. The three most relevant for vault building are:
+In Codex CLI, slash commands are shorthand instructions that invoke specific behaviors. The three most relevant for vault building are:
 
 | Command | Purpose |
 |---------|---------|
@@ -19,7 +19,7 @@ In OpenCode, slash commands are shorthand instructions that invoke specific beha
 | `/obsidian-markdown` | Generate frontmatter-complete Markdown notes |
 | `/obsidian-cli` | Run queries and searches against your vault |
 
-Think of these as telling OpenCode which lens to use: database design, note generation, or vault inspection.
+Think of these as telling Codex CLI which lens to use: database design, note generation, or vault inspection.
 
 ## `/obsidian-bases` — Generating Base Views
 
@@ -32,14 +32,14 @@ showing title, title_zh, author, date, and genre columns,
 sorted by date ascending.
 ```
 
-**Expected result:** OpenCode produces a `.base` file ready to save in your vault. It handles the filter syntax (`file.inFolder`, `file.hasTag`), the `order` list, and the `sort` block. You review it, adjust the folder path to match your vault structure, and save.
+**Expected result:** Codex CLI produces a `.base` file ready to save in your vault. It handles the filter syntax (`file.inFolder`, `file.hasTag`), the `order` list, and the `sort` block. You review it, adjust the folder path to match your vault structure, and save.
 
 > [!tip] Describe the Research Question, Not the Syntax
-> You do not need to know the exact YAML syntax for Bases. Describe what you want to see — "a table of all literary-society events after 1620, sorted by date" — and let OpenCode translate that into valid Base YAML.
+> You do not need to know the exact YAML syntax for Bases. Describe what you want to see — "a table of all literary-society events after 1620, sorted by date" — and let Codex CLI translate that into valid Base YAML.
 
 ## `/obsidian-markdown` — Batch-Generating Notes
 
-Use this command when you need to create multiple structured notes from a list of raw data. OpenCode will apply your template schema to each item.
+Use this command when you need to create multiple structured notes from a list of raw data. Codex CLI will apply your template schema to each item.
 
 **Sample prompt:**
 ```
@@ -60,7 +60,7 @@ native_place, roles, tags: [person].
 
 ### Batch-Creating Event Entries
 
-The same approach works for events. Provide a list of dates and names, and OpenCode generates structured Event notes:
+The same approach works for events. Provide a list of dates and names, and Codex CLI generates structured Event notes:
 
 **Sample prompt:**
 ```
@@ -104,8 +104,8 @@ Returns a list of notes that mention 松江 (Songjiang) either in their body tex
 ```
 Returns a list of Person notes where the `birth` field is blank or absent. Useful for identifying gaps in your data before building a timeline or sorted table.
 
-> [!note] OpenCode Reads Your Vault Structure
-> For `/obsidian-cli` commands to work accurately, OpenCode needs to be run from within your vault directory so it can access the file system. The more consistently you apply your schemas, the more useful these queries become.
+> [!note] Codex CLI Reads Your Vault Structure
+> For `/obsidian-cli` commands to work accurately, Codex CLI needs to be run from within your vault directory so it can access the file system. The more consistently you apply your schemas, the more useful these queries become.
 
 ## Combining Commands in a Workflow
 
@@ -121,8 +121,8 @@ Each command builds on the last. The result is a research database that would ha
 
 ## Exercise
 
-> [!example] Use OpenCode to Build a Mini-Database
-> Choose a topic in your own research (a dynasty, a literary movement, a regional network). Use OpenCode to:
+> [!example] Use Codex CLI to Build a Mini-Database
+> Choose a topic in your own research (a dynasty, a literary movement, a regional network). Use Codex CLI to:
 >
 > 1. `/obsidian-markdown` — Generate at least 3 Person or Event notes for figures or events you have not yet entered.
 > 2. `/obsidian-bases` — Generate a Base view showing those notes sorted by date or birth year.

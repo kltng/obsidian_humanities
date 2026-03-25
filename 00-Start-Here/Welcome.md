@@ -5,12 +5,12 @@ tags:
 
 # Welcome to the Obsidian Humanities Vault 歡迎
 
-This vault is a learning tool for humanities students. It teaches you to use **Obsidian** and **OpenCode** as tools for managing research data — from primary sources and bibliographies to prosopographic databases and network visualizations.
+This vault is a learning tool for humanities students. It teaches you to use **Obsidian** and **Codex CLI** as tools for managing research data — from primary sources and bibliographies to prosopographic databases and network visualizations.
 
 > [!info] Prerequisites 前提條件
 > Before using this vault, make sure you have:
 > - **Obsidian** installed — [Download Obsidian](https://obsidian.md)
-> - **OpenCode** installed — [Get OpenCode](https://opencode.ai)
+> - **Codex CLI** installed — [Get Codex CLI](https://github.com/openai/codex)
 > - **Minimal theme** — Install via Settings → Appearance → Themes → search "Minimal", or run:
 >   ```
 >   obsidian theme:install name="Minimal" enable
@@ -28,7 +28,7 @@ This vault contains:
 ## Where to Start 從哪裡開始
 
 1. Read [[How-to-Use-This-Vault]] to understand the structure
-2. Check out the [[OpenCode-Guide]] for AI-assisted workflows
+2. Check out the [[Codex-Guide]] for AI-assisted workflows
 3. Begin with [[01-Your-First-Note]] in the Foundations layer
 4. Explore the [[Qian-Qianyi|Sample Project]] to see a completed example
 

@@ -97,4 +97,4 @@ This kind of provincial or regional filtering is useful when studying a specific
 >
 > Then create a Base file at `My-Research/My-Places-Map.base` with a `map` view filtered to your `My-Research/` folder and tagged `place`. Open it and verify your pins appear correctly.
 
-When you are ready, continue to [[04-OpenCode-as-Vault-Builder]] to learn how to use OpenCode slash commands to generate and manage structured notes in bulk.
+When you are ready, continue to [[04-Codex-as-Vault-Builder]] to learn how to use Codex CLI slash commands to generate and manage structured notes in bulk.

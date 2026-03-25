@@ -104,4 +104,4 @@ You have completed Layer 1. You can now:
 - Use tags to categorize your research
 - Explore Bases views and Canvas diagrams
 
-Move on to **Layer 2** to learn how to use OpenCode to query and analyze your vault with AI assistance.
+Move on to **Layer 2** to learn how to use Codex CLI to query and analyze your vault with AI assistance.

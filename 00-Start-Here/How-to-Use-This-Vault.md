@@ -5,7 +5,7 @@ tags:
 
 # How to Use This Vault 如何使用本 Vault
 
-This vault is organized around a **5-layer curriculum** that progressively builds your skills in Obsidian and OpenCode for humanities research. Each layer builds on the last, and all layers use the Sample Project on Late Ming Literati Networks as a shared reference point.
+This vault is organized around a **5-layer curriculum** that progressively builds your skills in Obsidian and Codex CLI for humanities research. Each layer builds on the last, and all layers use the Sample Project on Late Ming Literati Networks as a shared reference point.
 
 ## The 5-Layer Curriculum 五層課程
 
@@ -22,40 +22,40 @@ Learn the essentials of Obsidian: creating notes, using wikilinks, applying temp
 ### Layer 2 — Research Workflow 研究工作流程
 **[[01-Reading-Notes|Start here: Reading Notes]]**
 
-Build a working research practice: managing bibliography, writing reading notes, and using OpenCode as a research assistant to summarize and connect sources.
+Build a working research practice: managing bibliography, writing reading notes, and using Codex CLI as a research assistant to summarize and connect sources.
 
 - Bibliography management
 - Structured reading notes
-- OpenCode as a research assistant (summarizing, connecting ideas)
+- Codex CLI as a research assistant (summarizing, connecting ideas)
 - Linking sources to people, places, and events
 
 ### Layer 3 — Structured Data 結構化資料
 **[[01-Frontmatter-Design|Start here: Frontmatter Design]]**
 
-Turn your notes into a queryable database using YAML frontmatter and Obsidian Bases. Use OpenCode as a vault builder to batch-create entries from raw data.
+Turn your notes into a queryable database using YAML frontmatter and Obsidian Bases. Use Codex CLI as a vault builder to batch-create entries from raw data.
 
 - Designing frontmatter schemas
 - Creating `.base` database views
 - Geographic data and place entries
-- OpenCode as a vault builder
+- Codex CLI as a vault builder
 
 ### Layer 4 — Analysis 分析
 **[[01-Network-Visualization|Start here: Network Visualization]]**
 
-Analyze patterns in your data using Canvas diagrams and Obsidian's graph view. Use OpenCode as a data processor to extract structured information from texts.
+Analyze patterns in your data using Canvas diagrams and Obsidian's graph view. Use Codex CLI as a data processor to extract structured information from texts.
 
 - Canvas network diagrams
 - Discovering patterns in linked data
 - Extracting place names, dates, and people from texts
-- OpenCode as a data processor
+- Codex CLI as a data processor
 
 ### Layer 5 — Customization 客製化
 **[[01-What-Are-MCP-Servers|Start here: What Are MCP Servers?]]**
 
-Extend your vault with MCP servers, OpenCode skills, and slash commands. Connect your vault to external databases like CBDB.
+Extend your vault with MCP servers, Codex CLI skills, and slash commands. Connect your vault to external databases like CBDB.
 
 - Understanding MCP servers
-- Installing and using OpenCode skills
+- Installing and using Codex CLI skills
 - Custom slash commands
 - Connecting to external research databases
 

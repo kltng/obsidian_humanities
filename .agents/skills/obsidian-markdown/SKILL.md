@@ -1,0 +1,1 @@
+/Users/kltang/skill-hub/obsidian-skills/skills/obsidian-markdown/SKILL.md

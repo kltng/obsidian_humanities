@@ -28,5 +28,5 @@ This is your personal research workspace. It mirrors the structure of the `Sampl
 | `Reading-Notes/` | Your annotated reading notes |
 | `Canvas/` | Visual relationship diagrams |
 
-> [!tip] Use OpenCode to help
-> Try asking OpenCode: "Create a new Person entry for [name] using the Person template"
+> [!tip] Use Codex CLI to help
+> Try asking Codex CLI: "Create a new Person entry for [name] using the Person template"

@@ -5,10 +5,10 @@
 
 ## Before You Begin
 
-Open OpenCode in your terminal from the vault root:
+Open Codex CLI in your terminal from the vault root:
 
 ```bash
-opencode
+codex
 ```
 
 If you are not sure what skills are available, start with:
@@ -27,14 +27,14 @@ This lists all installed skills and explains when to reach for each one.
 
 **Your task:**
 
-> Ask OpenCode to create a note with callouts, embeds, and wikilinks about a topic of your choice.
+> Ask Codex CLI to create a note with callouts, embeds, and wikilinks about a topic of your choice.
 
 **Steps:**
 
 1. Type `/obsidian-markdown` and press Enter.
 2. Follow up with a prompt such as:
    `"Create a reading note about the fall of the Western Roman Empire. Include a [!summary] callout, a [!quote] callout with an invented citation, a wikilink to [[Rome]], and a frontmatter block with tags."`
-3. OpenCode will generate a complete Obsidian note.
+3. Codex CLI will generate a complete Obsidian note.
 
 **Expected output:** A `.md` file with valid YAML frontmatter, at least two callout blocks, wikilinks connecting to other vault concepts, and clean prose.
 
@@ -46,14 +46,14 @@ This lists all installed skills and explains when to reach for each one.
 
 **Your task:**
 
-> Ask OpenCode to create a Base view showing all Texts filtered by genre.
+> Ask Codex CLI to create a Base view showing all Texts filtered by genre.
 
 **Steps:**
 
 1. Type `/obsidian-bases` and press Enter.
 2. Follow up with:
    `"Create a Bases view file that displays all notes in the Texts folder, filtered to show only entries where the genre field equals 'primary source', with columns for title, author, date, and genre."`
-3. OpenCode will generate a `.base` file you can save directly into your vault.
+3. Codex CLI will generate a `.base` file you can save directly into your vault.
 
 **Expected output:** A valid `.base` configuration file with the correct filter syntax and column definitions.
 
@@ -65,14 +65,14 @@ This lists all installed skills and explains when to reach for each one.
 
 **Your task:**
 
-> Ask OpenCode to search your vault for all notes mentioning a specific place.
+> Ask Codex CLI to search your vault for all notes mentioning a specific place.
 
 **Steps:**
 
 1. Type `/obsidian-cli` and press Enter.
 2. Follow up with:
    `"Search my vault for every note that contains the word 'Constantinople' and return a list of matching file paths."`
-3. OpenCode will construct and run the appropriate CLI command.
+3. Codex CLI will construct and run the appropriate CLI command.
 
 **Expected output:** A terminal command (and its result) listing every note in your vault that mentions the search term.
 
@@ -84,14 +84,14 @@ This lists all installed skills and explains when to reach for each one.
 
 **Your task:**
 
-> Ask OpenCode to generate a relationship diagram for your My-Research entries.
+> Ask Codex CLI to generate a relationship diagram for your My-Research entries.
 
 **Steps:**
 
 1. Type `/json-canvas` and press Enter.
 2. Follow up with:
    `"Generate a JSON Canvas diagram showing the relationships between the entries in My-Research/Texts, My-Research/People, and My-Research/Places. Connect each Text node to its relevant People and Places nodes with labeled edges."`
-3. OpenCode will produce a `.canvas` JSON file.
+3. Codex CLI will produce a `.canvas` JSON file.
 
 **Expected output:** A valid JSON Canvas file you can save as `My-Research/overview.canvas` and open directly in Obsidian to see the interactive diagram.
 
@@ -103,7 +103,7 @@ This lists all installed skills and explains when to reach for each one.
 
 **Your task:**
 
-> Ask OpenCode to extract content from a scholarly web page and save it as a reading note.
+> Ask Codex CLI to extract content from a scholarly web page and save it as a reading note.
 
 **Steps:**
 

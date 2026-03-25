@@ -75,7 +75,7 @@ Replace the `id=` value with the plugin's official ID from the community directo
 5. Your Place note should appear as a pin. Click it to confirm it links back to the note.
 
 > [!tip] Adding Coordinates to Existing Notes
-> If your Place notes do not yet have coordinates, ask OpenCode: `"Add a coordinates field to each note in My-Research/Places using decimal latitude/longitude."` It can look up approximate coordinates and insert the frontmatter field for you.
+> If your Place notes do not yet have coordinates, ask Codex CLI: `"Add a coordinates field to each note in My-Research/Places using decimal latitude/longitude."` It can look up approximate coordinates and insert the frontmatter field for you.
 
 ---
 
